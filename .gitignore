@@ -1,0 +1,92 @@
+# ----------------------
+# OS generated files
+# ----------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------
+# Logs & runtime files
+# ----------------------
+*.log
+*.pid
+*.seed
+*.out
+*.err
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+.env.*
+*.local
+
+# ----------------------
+# Dependency directories
+# ----------------------
+node_modules/
+vendor/
+
+# ----------------------
+# Build output
+# ----------------------
+dist/
+build/
+out/
+target/
+
+# ----------------------
+# Cache
+# ----------------------
+.cache/
+*.cache
+
+# ----------------------
+# IDE / Editor files
+# ----------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+.env/
+venv/
+.venv/
+
+# ----------------------
+# Java / Kotlin
+# ----------------------
+*.class
+*.jar
+*.war
+.gradle/
+build/
+
+# ----------------------
+# C / C++
+# ----------------------
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+
+# ----------------------
+# Misc
+# ----------------------
+coverage/
+*.tgz
+*.zip
+*.rar
